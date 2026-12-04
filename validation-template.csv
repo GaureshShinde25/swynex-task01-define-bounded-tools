@@ -1,0 +1,6 @@
+field_name,expected_type,required,allowed_values,validation_rule,notes
+# Add your field definitions below this line
+# Example:
+# id,int,true,,value > 0,Unique row identifier
+# name,str,true,,,Non-empty string
+# status,str,true,"active,inactive",,Enumerated string value
