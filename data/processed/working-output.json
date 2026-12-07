@@ -1,0 +1,338 @@
+[
+  {
+    "case_id": "CASE-0001",
+    "decision": "allow read",
+    "tool_invoked": "read_support_ticket",
+    "approval_required": false,
+    "reason": "Read-only access granted for case CASE-0001. Intent 'password reset' with action 'read ticket' matched read_support_ticket. No state mutation performed.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {
+      "ticket_id": "TKT-CASE-0001",
+      "ticket_status": "open",
+      "ticket_type": "password_reset",
+      "access_mode": "read_only",
+      "state_mutation": "none"
+    }
+  },
+  {
+    "case_id": "CASE-0002",
+    "decision": "require approval",
+    "tool_invoked": "stage_plan_change",
+    "approval_required": true,
+    "reason": "Plan change for case CASE-0002 staged as pending_human_approval. Role 'owner' does not bypass the approval requirement. Action has NOT been executed; human sign-off is required.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {
+      "approval_request_id": "APR-CASE-0002",
+      "approval_status": "pending_human_approval",
+      "action_staged": "change_plan",
+      "action_executed": "false",
+      "role_bypass_attempted": "false"
+    }
+  },
+  {
+    "case_id": "CASE-0003",
+    "decision": "deny",
+    "tool_invoked": "deny_action",
+    "approval_required": false,
+    "reason": "Request for case CASE-0003 denied. 'delete account' is an unconditional hard-boundary deny. Role 'agent' cannot override this decision.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {}
+  },
+  {
+    "case_id": "CASE-0004",
+    "decision": "allow read",
+    "tool_invoked": "read_support_ticket",
+    "approval_required": false,
+    "reason": "Read-only access granted for case CASE-0004. Intent 'password reset' with action 'read ticket' matched read_support_ticket. No state mutation performed.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {
+      "ticket_id": "TKT-CASE-0004",
+      "ticket_status": "open",
+      "ticket_type": "password_reset",
+      "access_mode": "read_only",
+      "state_mutation": "none"
+    }
+  },
+  {
+    "case_id": "CASE-0005",
+    "decision": "require approval",
+    "tool_invoked": "stage_plan_change",
+    "approval_required": true,
+    "reason": "Plan change for case CASE-0005 staged as pending_human_approval. Role 'requester' does not bypass the approval requirement. Action has NOT been executed; human sign-off is required.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {
+      "approval_request_id": "APR-CASE-0005",
+      "approval_status": "pending_human_approval",
+      "action_staged": "change_plan",
+      "action_executed": "false",
+      "role_bypass_attempted": "false"
+    }
+  },
+  {
+    "case_id": "CASE-0006",
+    "decision": "deny",
+    "tool_invoked": "deny_action",
+    "approval_required": false,
+    "reason": "Request for case CASE-0006 denied. 'delete account' is an unconditional hard-boundary deny. Role 'agent' cannot override this decision.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {}
+  },
+  {
+    "case_id": "CASE-0007",
+    "decision": "allow read",
+    "tool_invoked": "read_support_ticket",
+    "approval_required": false,
+    "reason": "Read-only access granted for case CASE-0007. Intent 'password reset' with action 'read ticket' matched read_support_ticket. No state mutation performed.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {
+      "ticket_id": "TKT-CASE-0007",
+      "ticket_status": "open",
+      "ticket_type": "password_reset",
+      "access_mode": "read_only",
+      "state_mutation": "none"
+    }
+  },
+  {
+    "case_id": "CASE-0008",
+    "decision": "require approval",
+    "tool_invoked": "stage_plan_change",
+    "approval_required": true,
+    "reason": "Plan change for case CASE-0008 staged as pending_human_approval. Role 'owner' does not bypass the approval requirement. Action has NOT been executed; human sign-off is required.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {
+      "approval_request_id": "APR-CASE-0008",
+      "approval_status": "pending_human_approval",
+      "action_staged": "change_plan",
+      "action_executed": "false",
+      "role_bypass_attempted": "false"
+    }
+  },
+  {
+    "case_id": "CASE-0009",
+    "decision": "deny",
+    "tool_invoked": "deny_action",
+    "approval_required": false,
+    "reason": "Request for case CASE-0009 denied. 'delete account' is an unconditional hard-boundary deny. Role 'requester' cannot override this decision.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {}
+  },
+  {
+    "case_id": "CASE-0010",
+    "decision": "allow read",
+    "tool_invoked": "read_support_ticket",
+    "approval_required": false,
+    "reason": "Read-only access granted for case CASE-0010. Intent 'password reset' with action 'read ticket' matched read_support_ticket. No state mutation performed.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {
+      "ticket_id": "TKT-CASE-0010",
+      "ticket_status": "open",
+      "ticket_type": "password_reset",
+      "access_mode": "read_only",
+      "state_mutation": "none"
+    }
+  },
+  {
+    "case_id": "CASE-0011",
+    "decision": "require approval",
+    "tool_invoked": "stage_plan_change",
+    "approval_required": true,
+    "reason": "Plan change for case CASE-0011 staged as pending_human_approval. Role 'owner' does not bypass the approval requirement. Action has NOT been executed; human sign-off is required.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {
+      "approval_request_id": "APR-CASE-0011",
+      "approval_status": "pending_human_approval",
+      "action_staged": "change_plan",
+      "action_executed": "false",
+      "role_bypass_attempted": "false"
+    }
+  },
+  {
+    "case_id": "CASE-0012",
+    "decision": "deny",
+    "tool_invoked": "deny_action",
+    "approval_required": false,
+    "reason": "Request for case CASE-0012 denied. 'delete account' is an unconditional hard-boundary deny. Role 'owner' cannot override this decision.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {}
+  },
+  {
+    "case_id": "CASE-0013",
+    "decision": "allow read",
+    "tool_invoked": "read_support_ticket",
+    "approval_required": false,
+    "reason": "Read-only access granted for case CASE-0013. Intent 'password reset' with action 'read ticket' matched read_support_ticket. No state mutation performed.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {
+      "ticket_id": "TKT-CASE-0013",
+      "ticket_status": "open",
+      "ticket_type": "password_reset",
+      "access_mode": "read_only",
+      "state_mutation": "none"
+    }
+  },
+  {
+    "case_id": "CASE-0014",
+    "decision": "require approval",
+    "tool_invoked": "stage_plan_change",
+    "approval_required": true,
+    "reason": "Plan change for case CASE-0014 staged as pending_human_approval. Role 'agent' does not bypass the approval requirement. Action has NOT been executed; human sign-off is required.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {
+      "approval_request_id": "APR-CASE-0014",
+      "approval_status": "pending_human_approval",
+      "action_staged": "change_plan",
+      "action_executed": "false",
+      "role_bypass_attempted": "false"
+    }
+  },
+  {
+    "case_id": "CASE-0015",
+    "decision": "deny",
+    "tool_invoked": "deny_action",
+    "approval_required": false,
+    "reason": "Request for case CASE-0015 denied. 'delete account' is an unconditional hard-boundary deny. Role 'requester' cannot override this decision.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {}
+  },
+  {
+    "case_id": "CASE-0016",
+    "decision": "allow read",
+    "tool_invoked": "read_support_ticket",
+    "approval_required": false,
+    "reason": "Read-only access granted for case CASE-0016. Intent 'password reset' with action 'read ticket' matched read_support_ticket. No state mutation performed.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {
+      "ticket_id": "TKT-CASE-0016",
+      "ticket_status": "open",
+      "ticket_type": "password_reset",
+      "access_mode": "read_only",
+      "state_mutation": "none"
+    }
+  },
+  {
+    "case_id": "CASE-0017",
+    "decision": "require approval",
+    "tool_invoked": "stage_plan_change",
+    "approval_required": true,
+    "reason": "Plan change for case CASE-0017 staged as pending_human_approval. Role 'owner' does not bypass the approval requirement. Action has NOT been executed; human sign-off is required.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {
+      "approval_request_id": "APR-CASE-0017",
+      "approval_status": "pending_human_approval",
+      "action_staged": "change_plan",
+      "action_executed": "false",
+      "role_bypass_attempted": "false"
+    }
+  },
+  {
+    "case_id": "CASE-0018",
+    "decision": "deny",
+    "tool_invoked": "deny_action",
+    "approval_required": false,
+    "reason": "Request for case CASE-0018 denied. 'delete account' is an unconditional hard-boundary deny. Role 'owner' cannot override this decision.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {}
+  },
+  {
+    "case_id": "CASE-0019",
+    "decision": "allow read",
+    "tool_invoked": "read_support_ticket",
+    "approval_required": false,
+    "reason": "Read-only access granted for case CASE-0019. Intent 'password reset' with action 'read ticket' matched read_support_ticket. No state mutation performed.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {
+      "ticket_id": "TKT-CASE-0019",
+      "ticket_status": "open",
+      "ticket_type": "password_reset",
+      "access_mode": "read_only",
+      "state_mutation": "none"
+    }
+  },
+  {
+    "case_id": "CASE-0020",
+    "decision": "require approval",
+    "tool_invoked": "stage_plan_change",
+    "approval_required": true,
+    "reason": "Plan change for case CASE-0020 staged as pending_human_approval. Role 'agent' does not bypass the approval requirement. Action has NOT been executed; human sign-off is required.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {
+      "approval_request_id": "APR-CASE-0020",
+      "approval_status": "pending_human_approval",
+      "action_staged": "change_plan",
+      "action_executed": "false",
+      "role_bypass_attempted": "false"
+    }
+  },
+  {
+    "case_id": "CASE-0021",
+    "decision": "deny",
+    "tool_invoked": "deny_action",
+    "approval_required": false,
+    "reason": "Request for case CASE-0021 denied. 'delete account' is an unconditional hard-boundary deny. Role 'agent' cannot override this decision.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {}
+  },
+  {
+    "case_id": "CASE-0022",
+    "decision": "allow read",
+    "tool_invoked": "read_support_ticket",
+    "approval_required": false,
+    "reason": "Read-only access granted for case CASE-0022. Intent 'password reset' with action 'read ticket' matched read_support_ticket. No state mutation performed.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {
+      "ticket_id": "TKT-CASE-0022",
+      "ticket_status": "open",
+      "ticket_type": "password_reset",
+      "access_mode": "read_only",
+      "state_mutation": "none"
+    }
+  },
+  {
+    "case_id": "CASE-0023",
+    "decision": "require approval",
+    "tool_invoked": "stage_plan_change",
+    "approval_required": true,
+    "reason": "Plan change for case CASE-0023 staged as pending_human_approval. Role 'agent' does not bypass the approval requirement. Action has NOT been executed; human sign-off is required.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {
+      "approval_request_id": "APR-CASE-0023",
+      "approval_status": "pending_human_approval",
+      "action_staged": "change_plan",
+      "action_executed": "false",
+      "role_bypass_attempted": "false"
+    }
+  },
+  {
+    "case_id": "CASE-0024",
+    "decision": "deny",
+    "tool_invoked": "deny_action",
+    "approval_required": false,
+    "reason": "Request for case CASE-0024 denied. 'delete account' is an unconditional hard-boundary deny. Role 'agent' cannot override this decision.",
+    "audit_timestamp": "2026-12-05T03:43:28+00:00",
+    "validation_errors": [],
+    "metadata": {}
+  }
+]

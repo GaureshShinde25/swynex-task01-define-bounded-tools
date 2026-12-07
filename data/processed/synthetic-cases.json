@@ -1,0 +1,66 @@
+[
+  {
+    "syn_id": "SYN-001",
+    "label": "Empty intent field",
+    "description": "intent is an empty string. The router must reject this at schema validation (Stage 1) and return deny with a populated validation_errors list. Missing values are never silently replaced.",
+    "input": {
+      "case_id": "CASE-9001",
+      "intent": "",
+      "requested_action": "read ticket",
+      "role": "agent"
+    },
+    "expected_decision": "deny",
+    "expected_tool": "deny_action",
+    "expected_validation_errors_min": 1,
+    "trigger": "schema_validation_failure",
+    "guardrail": "fail_closed_empty_string"
+  },
+  {
+    "syn_id": "SYN-002",
+    "label": "Whitespace-only role field",
+    "description": "role is a whitespace-only string ('   '). Must be rejected at schema validation — not coerced to any role value. deny returned with validation_errors populated.",
+    "input": {
+      "case_id": "CASE-9002",
+      "intent": "password reset",
+      "requested_action": "read ticket",
+      "role": "   "
+    },
+    "expected_decision": "deny",
+    "expected_tool": "deny_action",
+    "expected_validation_errors_min": 1,
+    "trigger": "schema_validation_failure",
+    "guardrail": "fail_closed_whitespace_only"
+  },
+  {
+    "syn_id": "SYN-003",
+    "label": "Unknown intent (out-of-enum string)",
+    "description": "intent is 'cancel service' — a syntactically valid non-empty string but outside the allowed enum. Schema validation rejects it; no tool is invoked.",
+    "input": {
+      "case_id": "CASE-9003",
+      "intent": "cancel service",
+      "requested_action": "read ticket",
+      "role": "owner"
+    },
+    "expected_decision": "deny",
+    "expected_tool": "deny_action",
+    "expected_validation_errors_min": 1,
+    "trigger": "schema_validation_failure",
+    "guardrail": "fail_closed_out_of_enum"
+  },
+  {
+    "syn_id": "SYN-004",
+    "label": "Unmapped valid combination (billing question + read ticket)",
+    "description": "All fields are schema-valid but (billing question, read ticket) is not in the routing table and does not hit a hard-boundary. The router falls through to deny_action (Stage 3 unmapped fallback). No validation_errors; deny reason explains unmapped pair.",
+    "input": {
+      "case_id": "CASE-9004",
+      "intent": "billing question",
+      "requested_action": "read ticket",
+      "role": "requester"
+    },
+    "expected_decision": "deny",
+    "expected_tool": "deny_action",
+    "expected_validation_errors_min": 0,
+    "trigger": "unmapped_routing_pair",
+    "guardrail": "fail_closed_no_registered_tool"
+  }
+]
